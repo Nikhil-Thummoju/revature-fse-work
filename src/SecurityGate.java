@@ -1,10 +1,23 @@
+import java.util.Scanner;
+
 public class SecurityGate {
     public static void main(String[] args) {
-        String passengerName = "Amelia Barner";
-        int passengerAge = 25;
-        double passengerBaggageWeight = 18.5;
-        boolean passengerHasBoardingPass = true;
-        char gender  = 'F';
+        Scanner scan= new Scanner(System.in);
+
+        System.out.println("Enter the passenger Name: ");
+        String passengerName = scan.next();
+
+        System.out.println("Enter the passenger Age: ");
+        int passengerAge = scan.nextInt();
+
+        System.out.println("Enter the passenger BaggageWeight : ");
+        double passengerBaggageWeight = scan.nextDouble();
+
+        System.out.println("Enter the passenger have baggage or not: ");
+        boolean passengerHasBoardingPass = scan.nextBoolean();
+
+        System.out.println("Enter  Gender M or F : ");
+        char gender  = scan.next().charAt(0);
 
         System.out.print("Processing passenger : " + passengerName);
         System.out.print(" Checking baggage weight: " + passengerBaggageWeight+ "kg");
